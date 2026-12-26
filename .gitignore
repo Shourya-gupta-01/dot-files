@@ -1,0 +1,36 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs, backups & temp files
+*.log
+*.bak
+*.tmp
+*.swp
+*~
+${tmp}
+.DS_Store
+
+# Runtime state & secrets (never commit)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*.json
+*secret*.yml
+*secret*.yaml
+*.secret
+*.token
+*credential*.json
+credentials*
+hosts.yml
+SingletonLock
+SingletonSocket
+SingletonCookie
+installed_listfile
+installed_true

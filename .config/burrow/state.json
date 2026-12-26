@@ -1,0 +1,61 @@
+{
+ "settings": {
+  "hidden": true,
+  "foldersFirst": true,
+  "singleClick": false,
+  "confirmDelete": true,
+  "automount": true,
+  "confirmTrash": false,
+  "relativeDates": true,
+  "thumbnails": true,
+  "extensions": true,
+  "grid": true,
+  "zoom": 3,
+  "sortField": "name",
+  "sortReversed": false,
+  "typeAhead": true,
+  "queueCopies": true,
+  "terminal": "kitty --directory",
+  "sidebar": true,
+  "statusBar": true,
+  "animations": true,
+  "vim": false,
+  "sounds": false,
+  "visitors": true,
+  "sunSky": true
+ },
+ "pins": [],
+ "looks": {},
+ "tagNames": [
+  {
+   "n": "Important",
+   "c": "#ff8a99"
+  },
+  {
+   "n": "Work",
+   "c": "#ffc39f"
+  },
+  {
+   "n": "Fun",
+   "c": "#a3e6da"
+  },
+  {
+   "n": "Later",
+   "c": "#fbe5b8"
+  },
+  {
+   "n": "Love",
+   "c": "#ffc8e6"
+  },
+  {
+   "n": "Ideas",
+   "c": "#dcbdff"
+  }
+ ],
+ "tagged": {},
+ "fileApps": {},
+ "lastDirs": [],
+ "servers": [],
+ "pickDirs": {},
+ "due": {}
+}

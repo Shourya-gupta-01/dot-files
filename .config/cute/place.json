@@ -1,0 +1,9 @@
+{
+  "lat": 0.0,
+  "lon": 0.0,
+  "city": "YOUR_CITY",
+  "auto": false,
+  "manual_lat": 0.0,
+  "manual_lon": 0.0,
+  "manual_city": "YOUR_CITY"
+}
