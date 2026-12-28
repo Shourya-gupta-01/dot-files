@@ -2,6 +2,10 @@
 
 Personal Linux desktop & terminal dotfiles (Hyprland, Quickshell, Cute/Pinxie rice, Illogical-Impulse, Fish, Kitty, Neovim, and theming/app configs), sanitized for public GitHub hosting.
 
+## Preview
+
+- [Desktop Showcase Recording (1080p MP4)](assets/demo.mp4)
+
 ## Included Configurations (`.config/`)
 
 - **Window Manager & Shell UI**: `hypr/`, `quickshell/`, `cute/`, `illogical-impulse/`, `burrow/`, `fuzzel/`, `wlogout/`, `xdg-desktop-portal/`, `systemd/user/`
